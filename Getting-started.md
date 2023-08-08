@@ -129,7 +129,7 @@ The extendable classes, and their methods, are below. Note that the function syn
 | PersistentDataType |                 |
 | PluginBase |
 
-Lastly, each of those extendable classes has a constructor method in which you can pass the user given class name.
+Lastly, each of the appropriate structs has a `from_extendable` method through which you can pass the user given class name.
 ```rust
         BukkitRunnable::from_extendable(
             env,                                               // &SharedJNIEnv
@@ -138,3 +138,6 @@ Lastly, each of those extendable classes has a constructor method in which you c
             format!("lib{}", std::env!("CARGO_CRATE_NAME")),   // The name of your library. Must match the filename.
             "HungerThread".to_string(),                        // The name of your instantiated class.
         )
+```
+
+If you have not decided to wait for the macro to be made then god bless your soul.
