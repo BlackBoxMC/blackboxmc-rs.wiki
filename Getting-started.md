@@ -140,4 +140,4 @@ Lastly, each of the appropriate structs has a `from_extendable` method through w
         )
 ```
 
-If you have not decided to wait for the macro to be made then god bless your soul.
+~~If you have not decided to wait for the macro to be made then god bless your soul.~~
